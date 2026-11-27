@@ -1,0 +1,492 @@
+﻿Symbol,CompanyName,TransactionType,Exchange,Quantity,FXRate,Currency,SecurityType,Price,CreateDate
+RY,Royal Bank Of Canada,Dividends,US,2870000,1.0000,USD,Equities,$1.2556,10/26/2026 - 00:00
+VOO,"Vanguard Group, Inc. - Vanguard S&P 500 ETF",Dividends,US,100000,1.0000,USD,Equities,$1.8226,09/28/2026 - 00:00
+SPY,SSgA Active Trust - SPDR S&P 500 ETF Trust,Dividends,US,685000,1.0000,USD,Equities,$1.8888,09/18/2026 - 00:00
+AAPL,Apple Inc,Dividends,US,100,1.0000,USD,Equities,$0.2700,08/10/2026 - 00:00
+B-APPL-3.250-08082029,Apple Inc - 3.250% - Aug 2029,Coupon Payment,US,1,1.0000,USD,Bonds,"$5,663,994.4231",08/08/2026 - 18:17
+RY,Royal Bank Of Canada,Dividends,US,2870000,1.0000,USD,Equities,$1.2476,07/27/2026 - 00:00
+RY,Royal Bank Of Canada,Market - Buy,US,2870000,1.0000,USD,Equities,$216.0900,07/16/2026 - 16:00
+B-APPL-3.250-08082029,Apple Inc - 3.250% - Aug 2029,Market - Buy,US,250000,1.0000,USD,Bonds,$969.3200,07/10/2026 - 14:30
+SPY,SSgA Active Trust - SPDR S&P 500 ETF Trust,Market - Buy,US,685000,1.0000,USD,Equities,$754.3300,07/10/2026 - 14:24
+VOO,"Vanguard Group, Inc. - Vanguard S&P 500 ETF",Dividends,US,100000,1.0000,USD,Equities,$1.9622,06/26/2026 - 00:00
+ATRA,Atara Biotherapeutics Inc,Short Proceeds,US,88000000,1.0000,USD,Equities,$8.7000,05/08/2026 - 09:36
+ATRA,Atara Biotherapeutics Inc,Market - Cover,US,88000000,1.0000,USD,Equities,$8.7000,05/08/2026 - 09:36
+RXT,Rackspace Technology Inc,Short Proceeds,US,222991216,1.0000,USD,Equities,$4.0200,05/08/2026 - 09:35
+RXT,Rackspace Technology Inc,Market - Cover,US,222991216,1.0000,USD,Equities,$4.0200,05/08/2026 - 09:35
+ATRA,Atara Biotherapeutics Inc,Short Proceeds,US,-8000000,1.0000,USD,Equities,$8.9200,05/07/2026 - 12:13
+ATRA,Atara Biotherapeutics Inc,Short Proceeds,US,-10000000,1.0000,USD,Equities,$8.1400,05/07/2026 - 11:51
+ATRA,Atara Biotherapeutics Inc,Short Proceeds,US,-20000000,1.0000,USD,Equities,$8.2800,05/07/2026 - 11:11
+ATRA,Atara Biotherapeutics Inc,Short Proceeds,US,-50000000,1.0000,USD,Equities,$8.5900,05/07/2026 - 10:56
+RXT,Rackspace Technology Inc,Short Proceeds,US,-72991216,1.0000,USD,Equities,$4.3800,05/07/2026 - 10:55
+RXT,Rackspace Technology Inc,Short Proceeds,US,-90000000,1.0000,USD,Equities,$4.4200,05/07/2026 - 10:55
+RXT,Rackspace Technology Inc,Short Proceeds,US,-40000000,1.0000,USD,Equities,$4.4200,05/07/2026 - 10:54
+RXT,Rackspace Technology Inc,Short Proceeds,US,-20000000,1.0000,USD,Equities,$4.4500,05/07/2026 - 10:53
+MNKD,Mannkind Corp,Short Proceeds,US,58000000,1.0000,USD,Equities,$3.6100,05/07/2026 - 10:52
+MNKD,Mannkind Corp,Market - Cover,US,58000000,1.0000,USD,Equities,$3.6100,05/07/2026 - 10:52
+EVC,Entravision Communications Corp. - Ordinary Shares - Class A,Short Proceeds,US,30000000,1.0000,USD,Equities,$7.6200,05/07/2026 - 10:52
+EVC,Entravision Communications Corp. - Ordinary Shares - Class A,Market - Cover,US,30000000,1.0000,USD,Equities,$7.6200,05/07/2026 - 10:52
+MNKD,Mannkind Corp,Short Proceeds,US,-20000000,1.0000,USD,Equities,$3.7300,05/06/2026 - 13:13
+EVC,Entravision Communications Corp. - Ordinary Shares - Class A,Short Proceeds,US,-10000000,1.0000,USD,Equities,$6.7800,05/06/2026 - 11:04
+MNKD,Mannkind Corp,Short Proceeds,US,-20000000,1.0000,USD,Equities,$3.8200,05/06/2026 - 10:25
+EVC,Entravision Communications Corp. - Ordinary Shares - Class A,Short Proceeds,US,-10000000,1.0000,USD,Equities,$6.9100,05/06/2026 - 10:01
+MNKD,Mannkind Corp,Short Proceeds,US,-18000000,1.0000,USD,Equities,$4.0300,05/06/2026 - 09:58
+EVC,Entravision Communications Corp. - Ordinary Shares - Class A,Short Proceeds,US,-10000000,1.0000,USD,Equities,$6.8600,05/06/2026 - 09:56
+BLZE,Backblaze Inc - Ordinary Shares - Class A,Short Proceeds,US,60000000,1.0000,USD,Equities,$7.1000,05/06/2026 - 09:54
+BLZE,Backblaze Inc - Ordinary Shares - Class A,Market - Cover,US,60000000,1.0000,USD,Equities,$7.1000,05/06/2026 - 09:54
+CLRB,Cellectar Biosciences Inc,Short Proceeds,US,60000000,1.0000,USD,Equities,$3.0100,05/06/2026 - 09:54
+CLRB,Cellectar Biosciences Inc,Market - Cover,US,60000000,1.0000,USD,Equities,$3.0100,05/06/2026 - 09:54
+BLZE,Backblaze Inc - Ordinary Shares - Class A,Short Proceeds,US,-10000000,1.0000,USD,Equities,$7.5300,05/05/2026 - 12:32
+BLZE,Backblaze Inc - Ordinary Shares - Class A,Short Proceeds,US,-10000000,1.0000,USD,Equities,$7.4600,05/05/2026 - 10:44
+BLZE,Backblaze Inc - Ordinary Shares - Class A,Short Proceeds,US,-10000000,1.0000,USD,Equities,$7.4400,05/05/2026 - 10:44
+BLZE,Backblaze Inc - Ordinary Shares - Class A,Short Proceeds,US,-30000000,1.0000,USD,Equities,$7.8100,05/05/2026 - 10:05
+CLRB,Cellectar Biosciences Inc,Short Proceeds,US,-60000000,1.0000,USD,Equities,$3.9400,05/05/2026 - 10:02
+VOO,"Vanguard Group, Inc. - Vanguard S&P 500 ETF",Market - Buy,US,100000,1.0000,USD,Equities,$649.3900,04/21/2026 - 12:30
+FEED,AGFEED INDUSTRIES,Short Proceeds,US,103169765,1.0000,USD,Equities,$3.5700,02/02/2026 - 09:33
+FEED,AGFEED INDUSTRIES,Market - Cover,US,103169765,1.0000,USD,Equities,$3.5700,02/02/2026 - 09:33
+LRHC,La Rosa Holdings Corp,Short Proceeds,US,52540691,1.0000,USD,Equities,$2.3500,02/02/2026 - 09:31
+LRHC,La Rosa Holdings Corp,Market - Cover,US,52540691,1.0000,USD,Equities,$2.3500,02/02/2026 - 09:31
+FEED,AGFEED INDUSTRIES,Short Proceeds,US,-24004467,1.0000,USD,Equities,$4.4100,01/30/2026 - 11:51
+LRHC,La Rosa Holdings Corp,Short Proceeds,US,-3300000,1.0000,USD,Equities,$4.0700,01/30/2026 - 11:19
+LRHC,La Rosa Holdings Corp,Short Proceeds,US,-9240691,1.0000,USD,Equities,$4.2100,01/30/2026 - 11:02
+TCGL,TechCreate Group Ltd. - Ordinary Shares - Class A,Market - Buy,US,100000,1.0000,USD,Equities,$239.4500,01/30/2026 - 10:59
+FEED,AGFEED INDUSTRIES,Short Proceeds,US,-2194482,1.0000,USD,Equities,$4.3100,01/30/2026 - 10:56
+LRHC,La Rosa Holdings Corp,Short Proceeds,US,-40000000,1.0000,USD,Equities,$4.1400,01/30/2026 - 10:55
+FEED,AGFEED INDUSTRIES,Short Proceeds,US,-8637065,1.0000,USD,Equities,$5.0400,01/30/2026 - 10:29
+FEED,AGFEED INDUSTRIES,Short Proceeds,US,-8333751,1.0000,USD,Equities,$5.3300,01/30/2026 - 10:22
+FEED,AGFEED INDUSTRIES,Short Proceeds,US,-40000000,1.0000,USD,Equities,$5.4200,01/30/2026 - 10:21
+FEED,AGFEED INDUSTRIES,Short Proceeds,US,-20000000,1.0000,USD,Equities,$5.3800,01/30/2026 - 10:21
+BNAI,Brand Engagement Network Inc,Short Proceeds,US,2000000,1.0000,USD,Equities,$29.8200,01/30/2026 - 09:37
+BNAI,Brand Engagement Network Inc,Market - Cover,US,2000000,1.0000,USD,Equities,$29.8200,01/30/2026 - 09:37
+FEED,AGFEED INDUSTRIES,Market - Sell,US,-100019672,1.0000,USD,Equities,$4.2800,01/30/2026 - 09:37
+BNAI,Brand Engagement Network Inc,Short Proceeds,US,1300000,1.0000,USD,Equities,$33.6400,01/30/2026 - 09:32
+FEED,AGFEED INDUSTRIES,Market - Sell,US,-60000000,1.0000,USD,Equities,$4.3300,01/30/2026 - 09:32
+BNAI,Brand Engagement Network Inc,Short Proceeds,US,-1300000,1.0000,USD,Equities,$60.0000,01/29/2026 - 12:06
+FEED,AGFEED INDUSTRIES,Market - Buy,US,40000000,1.0000,USD,Equities,$4.0700,01/29/2026 - 10:25
+FEED,AGFEED INDUSTRIES,Market - Buy,US,27000000,1.0000,USD,Equities,$4.4100,01/29/2026 - 10:11
+FEED,AGFEED INDUSTRIES,Market - Buy,US,549284,1.0000,USD,Equities,$4.0000,01/29/2026 - 09:55
+FEED,AGFEED INDUSTRIES,Market - Buy,US,30000000,1.0000,USD,Equities,$4.0000,01/29/2026 - 09:55
+BNAI,Brand Engagement Network Inc,Short Proceeds,US,-2000000,1.0000,USD,Equities,$58.3100,01/29/2026 - 09:52
+FEED,AGFEED INDUSTRIES,Market - Buy,US,6423536,1.0000,USD,Equities,$3.6700,01/29/2026 - 09:50
+FEED,AGFEED INDUSTRIES,Market - Buy,US,30000000,1.0000,USD,Equities,$3.6300,01/29/2026 - 09:48
+BNAI,Brand Engagement Network Inc,Market - Sell,US,-10500000,1.0000,USD,Equities,$64.8000,01/29/2026 - 09:41
+SLGB,Smart Logistics Global Ltd.,Short Proceeds,US,10000000,1.0000,USD,Equities,$3.3900,01/29/2026 - 09:36
+SLGB,Smart Logistics Global Ltd.,Market - Cover,US,10000000,1.0000,USD,Equities,$3.3900,01/29/2026 - 09:36
+FEED,AGFEED INDUSTRIES,Market - Buy,US,10000000,1.0000,USD,Equities,$2.3900,01/28/2026 - 11:18
+FEED,AGFEED INDUSTRIES,Market - Buy,US,1046852,1.0000,USD,Equities,$2.4500,01/28/2026 - 11:05
+BNAI,Brand Engagement Network Inc,Market - Buy,US,10000000,1.0000,USD,Equities,$74.9500,01/28/2026 - 11:04
+FEED,AGFEED INDUSTRIES,Market - Buy,US,15000000,1.0000,USD,Equities,$2.3200,01/28/2026 - 11:03
+BNAI,Brand Engagement Network Inc,Market - Buy,US,500000,1.0000,USD,Equities,$76.2000,01/28/2026 - 10:56
+SLGB,Smart Logistics Global Ltd.,Short Proceeds,US,-10000000,1.0000,USD,Equities,$3.7500,01/28/2026 - 10:41
+NUWE,Nuwellis Inc,Short Proceeds,US,100207666,1.0000,USD,Equities,$3.4700,01/28/2026 - 09:34
+NUWE,Nuwellis Inc,Market - Cover,US,100207666,1.0000,USD,Equities,$3.4700,01/28/2026 - 09:34
+NUWE,Nuwellis Inc,Short Proceeds,US,92000000,1.0000,USD,Equities,$3.6400,01/28/2026 - 09:31
+NUWE,Nuwellis Inc,Short Proceeds,US,-5500000,1.0000,USD,Equities,$3.6700,01/27/2026 - 10:58
+NUWE,Nuwellis Inc,Short Proceeds,US,-3000000,1.0000,USD,Equities,$3.6700,01/27/2026 - 10:58
+NUWE,Nuwellis Inc,Short Proceeds,US,-30000000,1.0000,USD,Equities,$3.6500,01/27/2026 - 10:57
+NUWE,Nuwellis Inc,Short Proceeds,US,-2000000,1.0000,USD,Equities,$4.1200,01/27/2026 - 09:45
+NUWE,Nuwellis Inc,Short Proceeds,US,-3000000,1.0000,USD,Equities,$4.1700,01/27/2026 - 09:44
+NUWE,Nuwellis Inc,Short Proceeds,US,-30000000,1.0000,USD,Equities,$4.1800,01/27/2026 - 09:43
+NUWE,Nuwellis Inc,Short Proceeds,US,-18707666,1.0000,USD,Equities,$4.2400,01/27/2026 - 09:43
+NUWE,Nuwellis Inc,Short Proceeds,US,-30000000,1.0000,USD,Equities,$4.1700,01/27/2026 - 09:42
+NUWE,Nuwellis Inc,Short Proceeds,US,-30000000,1.0000,USD,Equities,$4.1700,01/27/2026 - 09:42
+NUWE,Nuwellis Inc,Short Proceeds,US,-30000000,1.0000,USD,Equities,$4.1600,01/27/2026 - 09:42
+NUWE,Nuwellis Inc,Short Proceeds,US,-10000000,1.0000,USD,Equities,$4.1700,01/27/2026 - 09:42
+BATL,Battalion Oil Corp - Ordinary Shares (New),Short Proceeds,US,108593067,1.0000,USD,Equities,$3.0800,01/27/2026 - 09:32
+BATL,Battalion Oil Corp - Ordinary Shares (New),Market - Cover,US,108593067,1.0000,USD,Equities,$3.0800,01/27/2026 - 09:32
+BATL,Battalion Oil Corp - Ordinary Shares (New),Short Proceeds,US,-7800000,1.0000,USD,Equities,$4.1600,01/26/2026 - 14:09
+BATL,Battalion Oil Corp - Ordinary Shares (New),Short Proceeds,US,-17000000,1.0000,USD,Equities,$4.3900,01/26/2026 - 13:30
+BNAI,Brand Engagement Network Inc,Market - Sell,US,-2000000,1.0000,USD,Equities,$28.7000,01/26/2026 - 10:22
+BATL,Battalion Oil Corp - Ordinary Shares (New),Short Proceeds,US,-73793067,1.0000,USD,Equities,$4.2500,01/26/2026 - 10:22
+BATL,Battalion Oil Corp - Ordinary Shares (New),Short Proceeds,US,-10000000,1.0000,USD,Equities,$4.3400,01/26/2026 - 10:18
+DRCT,Direct Digital Holdings Inc - Ordinary Shares Class A,Short Proceeds,US,32000000,1.0000,USD,Equities,$3.6500,01/26/2026 - 09:34
+DRCT,Direct Digital Holdings Inc - Ordinary Shares Class A,Market - Cover,US,32000000,1.0000,USD,Equities,$3.6500,01/26/2026 - 09:34
+MOVE,Move Inc. ,Short Proceeds,US,10296972,1.0000,USD,Equities,$15.7900,01/26/2026 - 09:34
+MOVE,Move Inc. ,Market - Cover,US,10296972,1.0000,USD,Equities,$15.7900,01/26/2026 - 09:34
+DRCT,Direct Digital Holdings Inc - Ordinary Shares Class A,Short Proceeds,US,-2000000,1.0000,USD,Equities,$4.1100,01/23/2026 - 15:59
+DRCT,Direct Digital Holdings Inc - Ordinary Shares Class A,Short Proceeds,US,-10000000,1.0000,USD,Equities,$4.0500,01/23/2026 - 15:58
+MOVE,Move Inc. ,Short Proceeds,US,-500000,1.0000,USD,Equities,$17.4500,01/23/2026 - 11:13
+MOVE,Move Inc. ,Short Proceeds,US,-6796972,1.0000,USD,Equities,$17.3600,01/23/2026 - 11:12
+BNAI,Brand Engagement Network Inc,Market - Buy,US,2000000,1.0000,USD,Equities,$16.7600,01/23/2026 - 11:06
+MOVE,Move Inc. ,Short Proceeds,US,-3000000,1.0000,USD,Equities,$18.6100,01/23/2026 - 11:06
+DRCT,Direct Digital Holdings Inc - Ordinary Shares Class A,Short Proceeds,US,-20000000,1.0000,USD,Equities,$3.7300,01/23/2026 - 11:06
+SXTP,60 Degrees Pharmaceuticals Inc,Short Proceeds,US,20101633,1.0000,USD,Equities,$4.9600,01/23/2026 - 10:05
+SXTP,60 Degrees Pharmaceuticals Inc,Market - Cover,US,20101633,1.0000,USD,Equities,$4.9600,01/23/2026 - 10:05
+SXTP,60 Degrees Pharmaceuticals Inc,Short Proceeds,US,29000000,1.0000,USD,Equities,$4.6900,01/23/2026 - 09:35
+SXTP,60 Degrees Pharmaceuticals Inc,Short Proceeds,US,-2000000,1.0000,USD,Equities,$4.6700,01/22/2026 - 15:07
+SXTP,60 Degrees Pharmaceuticals Inc,Short Proceeds,US,-470009,1.0000,USD,Equities,$4.5900,01/22/2026 - 15:02
+SXTP,60 Degrees Pharmaceuticals Inc,Short Proceeds,US,-1800000,1.0000,USD,Equities,$4.5700,01/22/2026 - 12:32
+SXTP,60 Degrees Pharmaceuticals Inc,Short Proceeds,US,-5000000,1.0000,USD,Equities,$4.5800,01/22/2026 - 12:28
+SXTP,60 Degrees Pharmaceuticals Inc,Short Proceeds,US,-2000000,1.0000,USD,Equities,$5.3400,01/22/2026 - 11:58
+SXTP,60 Degrees Pharmaceuticals Inc,Short Proceeds,US,-10000000,1.0000,USD,Equities,$5.4400,01/22/2026 - 10:58
+SI/F6,Silver Futures JAN 26,Market - Sell,US,-1000,1.0000,USD,Futures,$95.1600,01/22/2026 - 10:57
+SXTP,60 Degrees Pharmaceuticals Inc,Short Proceeds,US,-12400000,1.0000,USD,Equities,$6.6200,01/22/2026 - 10:25
+SXTP,60 Degrees Pharmaceuticals Inc,Short Proceeds,US,-3431624,1.0000,USD,Equities,$6.7000,01/22/2026 - 10:24
+SXTP,60 Degrees Pharmaceuticals Inc,Short Proceeds,US,-12000000,1.0000,USD,Equities,$7.1000,01/22/2026 - 10:21
+PAVM,PAVmed Inc,Short Proceeds,US,1330000,1.0000,USD,Equities,$11.7700,01/22/2026 - 10:21
+PAVM,PAVmed Inc,Market - Cover,US,1330000,1.0000,USD,Equities,$11.7700,01/22/2026 - 10:21
+PAVM,PAVmed Inc,Short Proceeds,US,3670000,1.0000,USD,Equities,$11.8900,01/22/2026 - 09:39
+PAVM,PAVmed Inc,Short Proceeds,US,-500000,1.0000,USD,Equities,$16.3700,01/21/2026 - 13:55
+PAVM,PAVmed Inc,Short Proceeds,US,-1500000,1.0000,USD,Equities,$20.6000,01/21/2026 - 12:10
+PAVM,PAVmed Inc,Short Proceeds,US,-3000000,1.0000,USD,Equities,$21.4000,01/21/2026 - 11:57
+CJMB,Callan Jmb Inc,Market - Sell,US,-11987235,1.0000,USD,Equities,$3.7000,01/16/2026 - 15:36
+SPHL,Springview Holdings Ltd - Ordinary Shares - Class A,Market - Sell,US,-9000000,1.0000,USD,Equities,$7.3700,01/16/2026 - 15:34
+ROLR,High Roller Technologies Inc.,Market - Sell,US,-4189639,1.0000,USD,Equities,$18.4500,01/16/2026 - 15:33
+SPHL,Springview Holdings Ltd - Ordinary Shares - Class A,Market - Sell,US,-9000000,1.0000,USD,Equities,$8.7300,01/16/2026 - 11:17
+SPHL,Springview Holdings Ltd - Ordinary Shares - Class A,Market - Buy,US,2800000,1.0000,USD,Equities,$16.6500,01/15/2026 - 11:40
+CJMB,Callan Jmb Inc,Market - Buy,US,1987235,1.0000,USD,Equities,$5.0500,01/15/2026 - 11:36
+SPHL,Springview Holdings Ltd - Ordinary Shares - Class A,Market - Buy,US,3200000,1.0000,USD,Equities,$16.2300,01/15/2026 - 11:36
+SPHL,Springview Holdings Ltd - Ordinary Shares - Class A,Market - Buy,US,4000000,1.0000,USD,Equities,$13.3900,01/15/2026 - 11:04
+SPHL,Springview Holdings Ltd - Ordinary Shares - Class A,Market - Buy,US,5000000,1.0000,USD,Equities,$12.3000,01/15/2026 - 11:03
+ROLR,High Roller Technologies Inc.,Market - Sell,US,-4500000,1.0000,USD,Equities,$23.5000,01/15/2026 - 11:03
+SPHL,Springview Holdings Ltd - Ordinary Shares - Class A,Market - Buy,US,3000000,1.0000,USD,Equities,$11.7800,01/15/2026 - 11:02
+CJMB,Callan Jmb Inc,Market - Buy,US,10000000,1.0000,USD,Equities,$3.8300,01/15/2026 - 11:00
+ROLR,High Roller Technologies Inc.,Market - Buy,US,1689639,1.0000,USD,Equities,$25.0500,01/15/2026 - 10:35
+ROLR,High Roller Technologies Inc.,Market - Buy,US,2500000,1.0000,USD,Equities,$26.2500,01/15/2026 - 10:18
+SI/F6,Silver Futures JAN 26,Market - Sell,US,-681,1.0000,USD,Futures,$90.0950,01/15/2026 - 10:16
+BNAI,Brand Engagement Network Inc,Market - Sell,US,-10440000,1.0000,USD,Equities,$5.1300,01/15/2026 - 10:16
+EVTV,Envirotech Vehicles Inc,Market - Sell,US,-32500000,1.0000,USD,Equities,$3.1200,01/14/2026 - 11:59
+WATT,Energous Corp,Short Proceeds,US,6000000,1.0000,USD,Equities,$5.3600,01/14/2026 - 11:59
+WATT,Energous Corp,Market - Cover,US,6000000,1.0000,USD,Equities,$5.3600,01/14/2026 - 11:59
+ROLR,High Roller Technologies Inc.,Market - Buy,US,3500000,1.0000,USD,Equities,$15.8200,01/14/2026 - 10:44
+BNAI,Brand Engagement Network Inc,Market - Buy,US,8000000,1.0000,USD,Equities,$6.1000,01/14/2026 - 10:40
+ROLR,High Roller Technologies Inc.,Market - Buy,US,1000000,1.0000,USD,Equities,$13.9500,01/14/2026 - 10:33
+BNAI,Brand Engagement Network Inc,Market - Buy,US,2440000,1.0000,USD,Equities,$6.2700,01/14/2026 - 10:33
+IOTR,iOThree Ltd,Market - Sell,US,-10000000,1.0000,USD,Equities,$2.8500,01/14/2026 - 09:58
+XAIR,Beyond Air Inc,Market - Sell,US,-20000000,1.0000,USD,Equities,$1.7900,01/14/2026 - 09:57
+AHMA,Ambitions Enterprise Management Co LLC - Ordinary Shares - Class A,Short Proceeds,US,10778953,1.0000,USD,Equities,$14.3500,01/14/2026 - 09:57
+AHMA,Ambitions Enterprise Management Co LLC - Ordinary Shares - Class A,Market - Cover,US,10778953,1.0000,USD,Equities,$14.3500,01/14/2026 - 09:57
+EVTV,Envirotech Vehicles Inc,Market - Buy,US,10000000,1.0000,USD,Equities,$3.6400,01/13/2026 - 10:39
+AHMA,Ambitions Enterprise Management Co LLC - Ordinary Shares - Class A,Short Proceeds,US,-5778953,1.0000,USD,Equities,$10.1300,01/13/2026 - 10:37
+XAIR,Beyond Air Inc,Market - Buy,US,20000000,1.0000,USD,Equities,$2.3800,01/13/2026 - 10:35
+EVTV,Envirotech Vehicles Inc,Market - Buy,US,10000000,1.0000,USD,Equities,$3.6200,01/13/2026 - 10:34
+IOTR,iOThree Ltd,Market - Buy,US,10000000,1.0000,USD,Equities,$3.4400,01/13/2026 - 10:01
+EVTV,Envirotech Vehicles Inc,Market - Buy,US,10000000,1.0000,USD,Equities,$2.8100,01/13/2026 - 09:58
+AHMA,Ambitions Enterprise Management Co LLC - Ordinary Shares - Class A,Short Proceeds,US,-5000000,1.0000,USD,Equities,$9.3700,01/13/2026 - 09:55
+LVLU,Lulus Fashion Lounge Holdings Inc,Short Proceeds,US,3000000,1.0000,USD,Equities,$11.3000,01/13/2026 - 09:51
+LVLU,Lulus Fashion Lounge Holdings Inc,Market - Cover,US,3000000,1.0000,USD,Equities,$11.3000,01/13/2026 - 09:51
+OSS,One Stop Systems Inc,Market - Sell,US,-1000000,1.0000,USD,Equities,$11.2800,01/13/2026 - 09:50
+SI/F6,Silver Futures JAN 26,Market - Sell,US,-1200,1.0000,USD,Futures,$88.5350,01/13/2026 - 09:49
+OSS,One Stop Systems Inc,Market - Sell,US,-2000000,1.0000,USD,Equities,$11.5200,01/13/2026 - 09:48
+EVTV,Envirotech Vehicles Inc,Market - Buy,US,2500000,1.0000,USD,Equities,$3.1400,01/13/2026 - 09:47
+WATT,Energous Corp,Short Proceeds,US,-6000000,1.0000,USD,Equities,$6.5400,01/13/2026 - 09:45
+LVLU,Lulus Fashion Lounge Holdings Inc,Short Proceeds,US,2000000,1.0000,USD,Equities,$11.0000,01/13/2026 - 09:42
+OSS,One Stop Systems Inc,Market - Sell,US,-2000000,1.0000,USD,Equities,$11.8100,01/13/2026 - 09:41
+BDSX,Biodesix Inc,Short Proceeds,US,4500000,1.0000,USD,Equities,$8.1900,01/13/2026 - 09:36
+BDSX,Biodesix Inc,Market - Cover,US,4500000,1.0000,USD,Equities,$8.1900,01/13/2026 - 09:36
+OSS,One Stop Systems Inc,Market - Buy,US,5000000,1.0000,USD,Equities,$10.4900,01/12/2026 - 15:06
+BDSX,Biodesix Inc,Short Proceeds,US,-4500000,1.0000,USD,Equities,$8.1200,01/12/2026 - 15:05
+LVLU,Lulus Fashion Lounge Holdings Inc,Short Proceeds,US,-5000000,1.0000,USD,Equities,$13.3400,01/12/2026 - 15:05
+SI/F6,Silver Futures JAN 26,Market - Buy,US,720,1.0000,USD,Futures,$79.6250,01/06/2026 - 15:11
+SI/F6,Silver Futures JAN 26,Market - Buy,US,720,1.0000,USD,Futures,$79.5600,01/06/2026 - 15:10
+SI/F6,Silver Futures JAN 26,Market - Buy,US,720,1.0000,USD,Futures,$79.6150,01/06/2026 - 15:10
+SI/F6,Silver Futures JAN 26,Market - Buy,US,720,1.0000,USD,Futures,$79.6300,01/06/2026 - 15:09
+INBS,Intelligent Bio Solutions Inc,Short Proceeds,US,7200000,1.0000,USD,Equities,$10.8200,01/06/2026 - 12:30
+INBS,Intelligent Bio Solutions Inc,Market - Cover,US,7200000,1.0000,USD,Equities,$10.8200,01/06/2026 - 12:30
+MNTS,Momentus Inc - Ordinary Shares - Class A,Short Proceeds,US,5000000,1.0000,USD,Equities,$9.5400,01/06/2026 - 12:30
+MNTS,Momentus Inc - Ordinary Shares - Class A,Market - Cover,US,5000000,1.0000,USD,Equities,$9.5400,01/06/2026 - 12:30
+SI/F6,Silver Futures JAN 26,Market - Buy,US,1,1.0000,USD,Futures,$80.3450,01/06/2026 - 12:28
+INBS,Intelligent Bio Solutions Inc,Short Proceeds,US,-3200000,1.0000,USD,Equities,$11.1500,01/05/2026 - 15:44
+MNTS,Momentus Inc - Ordinary Shares - Class A,Short Proceeds,US,-5000000,1.0000,USD,Equities,$8.5300,01/05/2026 - 15:41
+INBS,Intelligent Bio Solutions Inc,Short Proceeds,US,-2000000,1.0000,USD,Equities,$11.1500,01/05/2026 - 15:40
+INBS,Intelligent Bio Solutions Inc,Short Proceeds,US,-2000000,1.0000,USD,Equities,$11.4500,01/05/2026 - 15:37
+DVLT,Datavault AI Inc.,Market - Sell,US,-13600000,1.0000,USD,Equities,$1.3200,01/05/2026 - 11:43
+PRZO,ParaZero Technologies Ltd,Market - Sell,US,-20000000,1.0000,USD,Equities,$1.1600,01/05/2026 - 11:42
+BNAI,Brand Engagement Network Inc,Market - Sell,US,-10000000,1.0000,USD,Equities,$3.5700,01/05/2026 - 11:42
+DVLT,Datavault AI Inc.,Market - Sell,US,-6400000,1.0000,USD,Equities,$1.4600,01/05/2026 - 09:45
+LVRO,Lavoro Ltd - Ordinary Shares - Class A,Market - Sell,US,-10000000,1.0000,USD,Equities,$0.8000,01/05/2026 - 09:44
+DVLT,Datavault AI Inc.,Market - Buy,US,20000000,1.0000,USD,Equities,$0.9658,01/02/2026 - 13:40
+PRZO,ParaZero Technologies Ltd,Market - Buy,US,20000000,1.0000,USD,Equities,$1.2100,01/02/2026 - 13:39
+SIDU,Sidus Space Inc - Ordinary Shares - Class A,Market - Sell,US,-5000000,1.0000,USD,Equities,$3.7900,01/02/2026 - 11:23
+BNAI,Brand Engagement Network Inc,Market - Buy,US,10000000,1.0000,USD,Equities,$4.0800,01/02/2026 - 11:22
+LVRO,Lavoro Ltd - Ordinary Shares - Class A,Market - Buy,US,10000000,1.0000,USD,Equities,$1.4100,01/02/2026 - 11:18
+ANGH,Anghami Inc,Short Proceeds,US,9000000,1.0000,USD,Equities,$3.9500,01/02/2026 - 11:17
+ANGH,Anghami Inc,Market - Cover,US,9000000,1.0000,USD,Equities,$3.9500,01/02/2026 - 11:17
+INBS,Intelligent Bio Solutions Inc,Short Proceeds,US,3600000,1.0000,USD,Equities,$8.5100,01/02/2026 - 11:16
+INBS,Intelligent Bio Solutions Inc,Market - Cover,US,3600000,1.0000,USD,Equities,$8.5100,01/02/2026 - 11:16
+ESHA,ESH Acquisition Corp - Ordinary Shares - Class A,Short Proceeds,US,1400000,1.0000,USD,Equities,$13.7000,01/02/2026 - 11:16
+ESHA,ESH Acquisition Corp - Ordinary Shares - Class A,Market - Cover,US,1400000,1.0000,USD,Equities,$13.7000,01/02/2026 - 11:16
+SIDU,Sidus Space Inc - Ordinary Shares - Class A,Market - Buy,US,5000000,1.0000,USD,Equities,$3.6400,12/31/2025 - 11:37
+ANGH,Anghami Inc,Short Proceeds,US,-9000000,1.0000,USD,Equities,$3.7800,12/31/2025 - 11:13
+INBS,Intelligent Bio Solutions Inc,Short Proceeds,US,-3600000,1.0000,USD,Equities,$8.0200,12/31/2025 - 11:02
+ESHA,ESH Acquisition Corp - Ordinary Shares - Class A,Short Proceeds,US,-1400000,1.0000,USD,Equities,$21.6600,12/31/2025 - 10:52
+AFJK,Aimei Health Technology Co Ltd,Short Proceeds,US,1100000,1.0000,USD,Equities,$98.0000,12/31/2025 - 10:27
+AFJK,Aimei Health Technology Co Ltd,Market - Cover,US,1100000,1.0000,USD,Equities,$98.0000,12/31/2025 - 10:27
+FLYE,International Jet Engine Supply Inc,Short Proceeds,US,5000000,1.0000,USD,Equities,$7.3200,12/31/2025 - 10:26
+FLYE,International Jet Engine Supply Inc,Market - Cover,US,5000000,1.0000,USD,Equities,$7.3200,12/31/2025 - 10:26
+EKSO,Ekso Bionics Holdings Inc,Market - Sell,US,-6000000,1.0000,USD,Equities,$9.0000,12/31/2025 - 10:26
+AFJK,Aimei Health Technology Co Ltd,Short Proceeds,US,-1100000,1.0000,USD,Equities,$70.5000,12/30/2025 - 14:44
+FLYE,International Jet Engine Supply Inc,Short Proceeds,US,-5000000,1.0000,USD,Equities,$7.4000,12/30/2025 - 12:01
+EKSO,Ekso Bionics Holdings Inc,Market - Buy,US,6000000,1.0000,USD,Equities,$12.1200,12/30/2025 - 11:36
+GLSI,Greenwich LifeSciences Inc,Market - Sell,US,-1000000,1.0000,USD,Equities,$27.1800,12/30/2025 - 11:31
+ASPC,Petrotech Oil & Gas Inc,Short Proceeds,US,5341004,1.0000,USD,Equities,$29.3400,12/29/2025 - 15:45
+ASPC,Petrotech Oil & Gas Inc,Market - Cover,US,5341004,1.0000,USD,Equities,$29.3400,12/29/2025 - 15:45
+GLSI,Greenwich LifeSciences Inc,Market - Buy,US,1000000,1.0000,USD,Equities,$25.5500,12/29/2025 - 15:13
+ASPC,Petrotech Oil & Gas Inc,Short Proceeds,US,5000000,1.0000,USD,Equities,$29.5000,12/29/2025 - 15:11
+ASPC,Petrotech Oil & Gas Inc,Short Proceeds,US,-9341004,1.0000,USD,Equities,$25.5800,12/26/2025 - 15:18
+ASPC,Petrotech Oil & Gas Inc,Short Proceeds,US,-1000000,1.0000,USD,Equities,$27.0400,12/26/2025 - 15:01
+ASPC,Petrotech Oil & Gas Inc,Short Proceeds,US,1000000,1.0000,USD,Equities,$13.9900,12/24/2025 - 12:33
+ASPC,Petrotech Oil & Gas Inc,Market - Cover,US,1000000,1.0000,USD,Equities,$13.9900,12/24/2025 - 12:33
+AFJK,Aimei Health Technology Co Ltd,Short Proceeds,US,1005749,1.0000,USD,Equities,$52.0000,12/24/2025 - 12:33
+AFJK,Aimei Health Technology Co Ltd,Market - Cover,US,1005749,1.0000,USD,Equities,$52.0000,12/24/2025 - 12:33
+ASTI,Ascent Solar Technologies Inc.,Short Proceeds,US,23000000,1.0000,USD,Equities,$4.7400,12/24/2025 - 12:33
+ASTI,Ascent Solar Technologies Inc.,Market - Cover,US,23000000,1.0000,USD,Equities,$4.7400,12/24/2025 - 12:33
+AFJK,Aimei Health Technology Co Ltd,Short Proceeds,US,-5749,1.0000,USD,Equities,$51.0000,12/23/2025 - 12:41
+ASPC,Petrotech Oil & Gas Inc,Short Proceeds,US,-1000000,1.0000,USD,Equities,$17.1500,12/23/2025 - 12:12
+ASTI,Ascent Solar Technologies Inc.,Short Proceeds,US,-7000000,1.0000,USD,Equities,$4.9400,12/23/2025 - 11:54
+AFJK,Aimei Health Technology Co Ltd,Short Proceeds,US,-500000,1.0000,USD,Equities,$53.0000,12/23/2025 - 11:44
+AFJK,Aimei Health Technology Co Ltd,Short Proceeds,US,-500000,1.0000,USD,Equities,$52.0100,12/23/2025 - 11:25
+ASTI,Ascent Solar Technologies Inc.,Short Proceeds,US,-10000000,1.0000,USD,Equities,$5.3100,12/23/2025 - 11:23
+MENS,Macy's Inc,Short Proceeds,US,20000000,1.0000,USD,Equities,$4.4000,12/23/2025 - 11:23
+MENS,Macy's Inc,Market - Cover,US,20000000,1.0000,USD,Equities,$4.4000,12/23/2025 - 11:23
+ASTI,Ascent Solar Technologies Inc.,Short Proceeds,US,-6000000,1.0000,USD,Equities,$6.0600,12/23/2025 - 10:57
+SIDU,Sidus Space Inc - Ordinary Shares - Class A,Market - Sell,US,-15000000,1.0000,USD,Equities,$1.4900,12/23/2025 - 10:47
+FJET,FastJet PLC,Short Proceeds,US,1566285,0.7630,GBP,Equities,£16.7000,12/23/2025 - 10:47
+FJET,FastJet PLC,Market - Cover,US,1566285,0.7630,GBP,Equities,£16.7000,12/23/2025 - 10:47
+FJET,FastJet PLC,Short Proceeds,US,-566285,0.7630,GBP,Equities,£16.4000,12/22/2025 - 13:31
+SIDU,Sidus Space Inc - Ordinary Shares - Class A,Market - Buy,US,15000000,1.0000,USD,Equities,$2.4200,12/22/2025 - 12:07
+FJET,FastJet PLC,Short Proceeds,US,-1000000,0.7630,GBP,Equities,£14.9500,12/22/2025 - 12:01
+MENS,Macy's Inc,Short Proceeds,US,-10000000,1.0000,USD,Equities,$5.6000,12/22/2025 - 12:00
+MENS,Macy's Inc,Short Proceeds,US,-10000000,1.0000,USD,Equities,$5.9100,12/22/2025 - 11:58
+AMCI,AMCI Acquisition Corp II - Ordinary Shares - Class A,Short Proceeds,US,5000000,1.0000,USD,Equities,$9.7900,12/17/2025 - 12:42
+AMCI,AMCI Acquisition Corp II - Ordinary Shares - Class A,Market - Cover,US,5000000,1.0000,USD,Equities,$9.7900,12/17/2025 - 12:42
+AMCI,AMCI Acquisition Corp II - Ordinary Shares - Class A,Short Proceeds,US,4000000,1.0000,USD,Equities,$10.4000,12/17/2025 - 12:05
+AMCI,AMCI Acquisition Corp II - Ordinary Shares - Class A,Short Proceeds,US,3000000,1.0000,USD,Equities,$10.5700,12/17/2025 - 10:03
+RADX,Radiopharm Theranostics Ltd - ADR,Short Proceeds,US,7000000,1.0000,USD,Equities,$6.0900,12/16/2025 - 09:47
+RADX,Radiopharm Theranostics Ltd - ADR,Market - Cover,US,7000000,1.0000,USD,Equities,$6.0900,12/16/2025 - 09:47
+RADX,Radiopharm Theranostics Ltd - ADR,Short Proceeds,US,3000000,1.0000,USD,Equities,$6.2700,12/16/2025 - 09:30
+AMCI,AMCI Acquisition Corp II - Ordinary Shares - Class A,Short Proceeds,US,-12000000,1.0000,USD,Equities,$7.0400,12/15/2025 - 15:52
+RADX,Radiopharm Theranostics Ltd - ADR,Short Proceeds,US,-10000000,1.0000,USD,Equities,$10.3600,12/15/2025 - 15:51
+RYM,"RYTHM, Inc.",Short Proceeds,US,4000000,1.0000,USD,Equities,$21.8800,12/15/2025 - 09:41
+RYM,"RYTHM, Inc.",Market - Cover,US,4000000,1.0000,USD,Equities,$21.8800,12/15/2025 - 09:41
+RYM,"RYTHM, Inc.",Short Proceeds,US,2000000,1.0000,USD,Equities,$22.7000,12/15/2025 - 09:31
+ARBKL,Argo Blockchain Plc - 8.75% NT REDEEM 30/11/2026 USD 25 - US0401262037,Market - Buy,US,2478402,1.0000,USD,Equities,$5.1000,12/12/2025 - 15:51
+RYM,"RYTHM, Inc.",Short Proceeds,US,-1000000,1.0000,USD,Equities,$24.3000,12/12/2025 - 15:50
+RYM,"RYTHM, Inc.",Short Proceeds,US,-5000000,1.0000,USD,Equities,$24.2300,12/12/2025 - 15:45
+ARBKL,Argo Blockchain Plc - 8.75% NT REDEEM 30/11/2026 USD 25 - US0401262037,Market - Buy,US,7000000,1.0000,USD,Equities,$4.8600,12/12/2025 - 12:00
+BTTC,Black Titan Corp.,Short Proceeds,US,11508674,1.0000,USD,Equities,$3.5100,12/12/2025 - 09:34
+BTTC,Black Titan Corp.,Market - Cover,US,11508674,1.0000,USD,Equities,$3.5100,12/12/2025 - 09:34
+MIGI,Mawson Infrastructure Group Inc,Short Proceeds,US,1635493,1.0000,USD,Equities,$5.6400,12/12/2025 - 09:34
+MIGI,Mawson Infrastructure Group Inc,Market - Cover,US,1635493,1.0000,USD,Equities,$5.6400,12/12/2025 - 09:34
+MIGI,Mawson Infrastructure Group Inc,Short Proceeds,US,1600000,1.0000,USD,Equities,$5.7000,12/12/2025 - 09:32
+BTTC,Black Titan Corp.,Short Proceeds,US,10000000,1.0000,USD,Equities,$3.5500,12/12/2025 - 09:32
+MIGI,Mawson Infrastructure Group Inc,Short Proceeds,US,-2000000,1.0000,USD,Equities,$6.3000,12/11/2025 - 15:47
+MIGI,Mawson Infrastructure Group Inc,Short Proceeds,US,-635493,1.0000,USD,Equities,$11.5500,12/11/2025 - 13:04
+MIGI,Mawson Infrastructure Group Inc,Short Proceeds,US,-600000,1.0000,USD,Equities,$11.7300,12/11/2025 - 12:58
+BTTC,Black Titan Corp.,Short Proceeds,US,-4000000,1.0000,USD,Equities,$5.1100,12/11/2025 - 12:35
+BTTC,Black Titan Corp.,Short Proceeds,US,-4000000,1.0000,USD,Equities,$5.3100,12/11/2025 - 12:33
+BTTC,Black Titan Corp.,Short Proceeds,US,-4637293,1.0000,USD,Equities,$5.4500,12/11/2025 - 12:33
+BBGI,Beasley Broadcast Group Inc - Ordinary Shares - Class A,Short Proceeds,US,1512131,1.0000,USD,Equities,$9.4300,12/11/2025 - 12:32
+BBGI,Beasley Broadcast Group Inc - Ordinary Shares - Class A,Market - Cover,US,1512131,1.0000,USD,Equities,$9.4300,12/11/2025 - 12:32
+BTTC,Black Titan Corp.,Short Proceeds,US,-3000000,1.0000,USD,Equities,$5.7500,12/11/2025 - 12:21
+BTTC,Black Titan Corp.,Short Proceeds,US,-2871381,1.0000,USD,Equities,$6.2600,12/11/2025 - 12:04
+BBGI,Beasley Broadcast Group Inc - Ordinary Shares - Class A,Short Proceeds,US,800000,1.0000,USD,Equities,$10.5900,12/11/2025 - 12:02
+BTTC,Black Titan Corp.,Short Proceeds,US,-3000000,1.0000,USD,Equities,$5.9700,12/11/2025 - 11:41
+BBGI,Beasley Broadcast Group Inc - Ordinary Shares - Class A,Short Proceeds,US,1000000,1.0000,USD,Equities,$8.8500,12/11/2025 - 09:30
+BBGI,Beasley Broadcast Group Inc - Ordinary Shares - Class A,Short Proceeds,US,-1500000,1.0000,USD,Equities,$18.0600,12/10/2025 - 15:48
+BBGI,Beasley Broadcast Group Inc - Ordinary Shares - Class A,Short Proceeds,US,-12131,1.0000,USD,Equities,$20.0400,12/10/2025 - 15:48
+BBGI,Beasley Broadcast Group Inc - Ordinary Shares - Class A,Short Proceeds,US,-1000000,1.0000,USD,Equities,$19.1100,12/10/2025 - 15:30
+BBGI,Beasley Broadcast Group Inc - Ordinary Shares - Class A,Short Proceeds,US,-700000,1.0000,USD,Equities,$19.1400,12/10/2025 - 15:22
+BBGI,Beasley Broadcast Group Inc - Ordinary Shares - Class A,Short Proceeds,US,-100000,1.0000,USD,Equities,$19.1300,12/10/2025 - 15:21
+SMX,STRUCTURED PRODUCTS CORP,Short Proceeds,US,140000,1.0000,USD,Equities,$150.0000,12/10/2025 - 13:41
+SMX,STRUCTURED PRODUCTS CORP,Market - Cover,US,140000,1.0000,USD,Equities,$150.0000,12/10/2025 - 13:41
+SMX,STRUCTURED PRODUCTS CORP,Short Proceeds,US,-50000,1.0000,USD,Equities,$8.7000,11/26/2025 - 12:59
+SMX,STRUCTURED PRODUCTS CORP,Short Proceeds,US,-60000,1.0000,USD,Equities,$8.4400,11/26/2025 - 12:21
+SMX,STRUCTURED PRODUCTS CORP,Short Proceeds,US,-30000,1.0000,USD,Equities,$8.3000,11/26/2025 - 11:48
+KZIA,Kazia Therapeutics Limited - ADR,Short Proceeds,US,97497,1.0000,USD,Equities,$12.3500,11/26/2025 - 10:40
+KZIA,Kazia Therapeutics Limited - ADR,Market - Cover,US,97497,1.0000,USD,Equities,$12.3500,11/26/2025 - 10:40
+KZIA,Kazia Therapeutics Limited - ADR,Short Proceeds,US,-77497,1.0000,USD,Equities,$12.2600,11/25/2025 - 15:56
+KZIA,Kazia Therapeutics Limited - ADR,Short Proceeds,US,-20000,1.0000,USD,Equities,$12.0500,11/25/2025 - 15:54
+ZJK,ZJK Industrial Co Ltd.,Short Proceeds,US,80000,1.0000,USD,Equities,$3.5600,11/25/2025 - 09:35
+ZJK,ZJK Industrial Co Ltd.,Market - Cover,US,80000,1.0000,USD,Equities,$3.5600,11/25/2025 - 09:35
+ZJK,ZJK Industrial Co Ltd.,Short Proceeds,US,-40000,1.0000,USD,Equities,$3.5600,11/24/2025 - 12:01
+ZJK,ZJK Industrial Co Ltd.,Short Proceeds,US,-40000,1.0000,USD,Equities,$3.5600,11/24/2025 - 12:01
+FOXX,Foxx Development Holdings Inc.,Short Proceeds,US,103000,1.0000,USD,Equities,$3.5100,11/24/2025 - 11:21
+FOXX,Foxx Development Holdings Inc.,Market - Cover,US,103000,1.0000,USD,Equities,$3.5100,11/24/2025 - 11:21
+FOXX,Foxx Development Holdings Inc.,Short Proceeds,US,67000,1.0000,USD,Equities,$2.8600,11/24/2025 - 10:11
+FOXX,Foxx Development Holdings Inc.,Short Proceeds,US,60000,1.0000,USD,Equities,$3.2000,11/24/2025 - 09:34
+FOXX,Foxx Development Holdings Inc.,Short Proceeds,US,70000,1.0000,USD,Equities,$3.4400,11/24/2025 - 09:31
+FOXX,Foxx Development Holdings Inc.,Short Proceeds,US,-300000,1.0000,USD,Equities,$3.5800,11/21/2025 - 15:45
+EPSM,Epsium Enterprise Ltd.,Short Proceeds,US,211019,1.0000,USD,Equities,$3.6700,11/21/2025 - 15:44
+EPSM,Epsium Enterprise Ltd.,Market - Cover,US,211019,1.0000,USD,Equities,$3.6700,11/21/2025 - 15:44
+EPSM,Epsium Enterprise Ltd.,Short Proceeds,US,50000,1.0000,USD,Equities,$3.5800,11/21/2025 - 15:24
+EPSM,Epsium Enterprise Ltd.,Short Proceeds,US,-30000,1.0000,USD,Equities,$3.7800,11/20/2025 - 15:10
+EPSM,Epsium Enterprise Ltd.,Short Proceeds,US,-40000,1.0000,USD,Equities,$3.7200,11/20/2025 - 15:09
+EPSM,Epsium Enterprise Ltd.,Short Proceeds,US,-74019,1.0000,USD,Equities,$3.7200,11/20/2025 - 15:09
+EPSM,Epsium Enterprise Ltd.,Short Proceeds,US,-90000,1.0000,USD,Equities,$3.7200,11/20/2025 - 15:08
+SGBX,Safe & Green Holdings Corp,Short Proceeds,US,105428,1.0000,USD,Equities,$3.9900,11/20/2025 - 15:07
+SGBX,Safe & Green Holdings Corp,Market - Cover,US,105428,1.0000,USD,Equities,$3.9900,11/20/2025 - 15:07
+EPSM,Epsium Enterprise Ltd.,Short Proceeds,US,-7000,1.0000,USD,Equities,$4.2100,11/20/2025 - 13:42
+EPSM,Epsium Enterprise Ltd.,Short Proceeds,US,-20000,1.0000,USD,Equities,$4.1600,11/20/2025 - 13:40
+SGBX,Safe & Green Holdings Corp,Short Proceeds,US,-23000,1.0000,USD,Equities,$6.1300,11/19/2025 - 15:43
+SGBX,Safe & Green Holdings Corp,Short Proceeds,US,-42428,1.0000,USD,Equities,$6.1700,11/19/2025 - 15:42
+SGBX,Safe & Green Holdings Corp,Short Proceeds,US,-40000,1.0000,USD,Equities,$6.1000,11/19/2025 - 15:40
+ONDS,Ondas Holdings Inc,Market - Sell,US,-50000,1.0000,USD,Equities,$7.6000,11/19/2025 - 15:38
+OLMA,Olema Pharmaceuticals Inc,Market - Sell,US,-20000,1.0000,USD,Equities,$19.8000,11/19/2025 - 15:38
+ONDS,Ondas Holdings Inc,Market - Buy,US,50000,1.0000,USD,Equities,$7.7300,11/18/2025 - 14:31
+ATGL,Alpha Technology Group Ltd,Market - Sell,US,-31000,1.0000,USD,Equities,$16.1300,11/18/2025 - 14:21
+OLMA,Olema Pharmaceuticals Inc,Market - Buy,US,20000,1.0000,USD,Equities,$23.4200,11/18/2025 - 09:33
+ATGL,Alpha Technology Group Ltd,Market - Buy,US,16000,1.0000,USD,Equities,$26.0000,11/17/2025 - 15:41
+ATGL,Alpha Technology Group Ltd,Market - Buy,US,15000,1.0000,USD,Equities,$28.5000,11/17/2025 - 14:27
+ONDS,Ondas Holdings Inc,Short Proceeds,US,211295,1.0000,USD,Equities,$6.3900,11/17/2025 - 10:46
+ONDS,Ondas Holdings Inc,Market - Cover,US,211295,1.0000,USD,Equities,$6.3900,11/17/2025 - 10:46
+ONDS,Ondas Holdings Inc,Short Proceeds,US,-60000,1.0000,USD,Equities,$6.7500,11/13/2025 - 12:33
+ONDS,Ondas Holdings Inc,Short Proceeds,US,-81295,1.0000,USD,Equities,$6.7200,11/13/2025 - 12:32
+ONDS,Ondas Holdings Inc,Short Proceeds,US,-70000,1.0000,USD,Equities,$6.7200,11/13/2025 - 12:29
+CMCT,Creative Media & Community Trust,Short Proceeds,US,130000,1.0000,USD,Equities,$6.5900,11/13/2025 - 12:12
+CMCT,Creative Media & Community Trust,Market - Cover,US,130000,1.0000,USD,Equities,$6.5900,11/13/2025 - 12:12
+CMCT,Creative Media & Community Trust,Short Proceeds,US,-50000,1.0000,USD,Equities,$8.1100,11/12/2025 - 11:53
+CMCT,Creative Media & Community Trust,Short Proceeds,US,-40000,1.0000,USD,Equities,$7.9900,11/12/2025 - 11:40
+CMCT,Creative Media & Community Trust,Short Proceeds,US,-40000,1.0000,USD,Equities,$7.8600,11/12/2025 - 11:13
+DTCK,Davis Commodities Ltd.,Market - Sell,US,-250000,1.0000,USD,Equities,$1.8300,11/07/2025 - 11:12
+DTCK,Davis Commodities Ltd.,Market - Buy,US,250000,1.0000,USD,Equities,$6.1000,11/05/2025 - 12:05
+DTCK,Davis Commodities Ltd.,Short Proceeds,US,580000,1.0000,USD,Equities,$6.1200,11/05/2025 - 12:03
+DTCK,Davis Commodities Ltd.,Market - Cover,US,580000,1.0000,USD,Equities,$6.1200,11/05/2025 - 12:03
+DTCK,Davis Commodities Ltd.,Short Proceeds,US,-580000,1.0000,USD,Equities,$5.1400,11/04/2025 - 14:27
+TERN,Terns Pharmaceuticals Inc,Short Proceeds,US,240000,1.0000,USD,Equities,$17.4900,11/04/2025 - 14:25
+TERN,Terns Pharmaceuticals Inc,Market - Cover,US,240000,1.0000,USD,Equities,$17.4900,11/04/2025 - 14:25
+TERN,Terns Pharmaceuticals Inc,Short Proceeds,US,100000,1.0000,USD,Equities,$18.0500,11/04/2025 - 09:40
+TERN,Terns Pharmaceuticals Inc,Short Proceeds,US,-340000,1.0000,USD,Equities,$14.7100,11/03/2025 - 14:54
+CABA,Cabaletta Bio Inc,Short Proceeds,US,300000,1.0000,USD,Equities,$2.9400,11/03/2025 - 11:09
+CABA,Cabaletta Bio Inc,Market - Cover,US,300000,1.0000,USD,Equities,$2.9400,11/03/2025 - 11:09
+CABA,Cabaletta Bio Inc,Short Proceeds,US,400000,1.0000,USD,Equities,$2.9200,11/03/2025 - 10:15
+CABA,Cabaletta Bio Inc,Short Proceeds,US,300000,1.0000,USD,Equities,$3.2600,11/03/2025 - 09:44
+CABA,Cabaletta Bio Inc,Short Proceeds,US,-1000000,1.0000,USD,Equities,$3.6300,10/31/2025 - 15:57
+CMBM,Cambium Networks Corp,Short Proceeds,US,662876,1.0000,USD,Equities,$3.1800,10/31/2025 - 13:42
+CMBM,Cambium Networks Corp,Market - Cover,US,662876,1.0000,USD,Equities,$3.1800,10/31/2025 - 13:42
+CMBM,Cambium Networks Corp,Short Proceeds,US,-317000,1.0000,USD,Equities,$3.8300,10/30/2025 - 13:44
+CMBM,Cambium Networks Corp,Short Proceeds,US,-65876,1.0000,USD,Equities,$4.0900,10/30/2025 - 13:15
+CMBM,Cambium Networks Corp,Short Proceeds,US,-280000,1.0000,USD,Equities,$4.3400,10/30/2025 - 12:20
+AESI,Atlas Energy Solutions Inc.,Stop - Sell,US,-200000,1.0000,USD,Equities,$12.1500,10/30/2025 - 12:18
+AESI,Atlas Energy Solutions Inc.,Market - Buy,US,200000,1.0000,USD,Equities,$12.1000,10/29/2025 - 15:59
+WKEY,WISeKey International Holding Ltd - ADR,Short Proceeds,US,94000,1.0000,USD,Equities,$15.1900,10/29/2025 - 15:09
+WKEY,WISeKey International Holding Ltd - ADR,Market - Cover,US,94000,1.0000,USD,Equities,$15.1900,10/29/2025 - 15:09
+FRMI,Fermi Inc,Short Proceeds,US,23000,1.0000,USD,Equities,$28.5100,10/29/2025 - 15:08
+FRMI,Fermi Inc,Market - Cover,US,23000,1.0000,USD,Equities,$28.5100,10/29/2025 - 15:08
+ARQT,Gigaset AG,Short Proceeds,US,30000,1.0000,USD,Equities,$25.3500,10/29/2025 - 15:08
+ARQT,Gigaset AG,Market - Cover,US,30000,1.0000,USD,Equities,$25.3500,10/29/2025 - 15:08
+WKEY,WISeKey International Holding Ltd - ADR,Short Proceeds,US,-40000,1.0000,USD,Equities,$14.0000,10/28/2025 - 15:11
+WKEY,WISeKey International Holding Ltd - ADR,Short Proceeds,US,-54000,1.0000,USD,Equities,$13.9900,10/28/2025 - 15:10
+FRMI,Fermi Inc,Short Proceeds,US,-23000,1.0000,USD,Equities,$30.0400,10/28/2025 - 15:09
+ARQT,Gigaset AG,Short Proceeds,US,-30000,1.0000,USD,Equities,$24.9500,10/28/2025 - 15:09
+CODX,Co-Diagnostics Inc,Market - Sell,US,-850000,1.0000,USD,Equities,$0.5899,10/28/2025 - 11:37
+CODX,Co-Diagnostics Inc,Market - Buy,US,300000,1.0000,USD,Equities,$1.3000,10/27/2025 - 15:07
+CODX,Co-Diagnostics Inc,Market - Buy,US,550000,1.0000,USD,Equities,$1.3200,10/27/2025 - 15:01
+NUAI,New Era Energy & Digital Inc.,Short Proceeds,US,370633,1.0000,USD,Equities,$6.2400,10/27/2025 - 12:14
+NUAI,New Era Energy & Digital Inc.,Stop - Cover,US,370633,1.0000,USD,Equities,$6.2400,10/27/2025 - 12:14
+NEUP,Neuphoria Therapeutics Inc.,Short Proceeds,US,80000,1.0000,USD,Equities,$5.1100,10/27/2025 - 11:15
+NEUP,Neuphoria Therapeutics Inc.,Market - Cover,US,80000,1.0000,USD,Equities,$5.1100,10/27/2025 - 11:15
+GNTA,GENTA INC,Short Proceeds,US,110000,1.0000,USD,Equities,$3.5100,10/27/2025 - 11:15
+GNTA,GENTA INC,Market - Cover,US,110000,1.0000,USD,Equities,$3.5100,10/27/2025 - 11:15
+GNTA,GENTA INC,Short Proceeds,US,-20000,1.0000,USD,Equities,$6.3600,10/24/2025 - 15:56
+NUAI,New Era Energy & Digital Inc.,Short Proceeds,US,-120000,1.0000,USD,Equities,$6.0700,10/24/2025 - 15:43
+NUAI,New Era Energy & Digital Inc.,Short Proceeds,US,-90633,1.0000,USD,Equities,$6.1300,10/24/2025 - 15:41
+NUAI,New Era Energy & Digital Inc.,Short Proceeds,US,-80000,1.0000,USD,Equities,$6.0500,10/24/2025 - 15:37
+NEUP,Neuphoria Therapeutics Inc.,Short Proceeds,US,-40000,1.0000,USD,Equities,$6.2200,10/24/2025 - 15:24
+NUAI,New Era Energy & Digital Inc.,Short Proceeds,US,-40000,1.0000,USD,Equities,$5.8000,10/24/2025 - 15:23
+GNTA,GENTA INC,Short Proceeds,US,-40000,1.0000,USD,Equities,$6.0600,10/24/2025 - 15:23
+SLMT,Brera Holdings PLC - Ordinary Shares - Class B,Short Proceeds,US,20000,1.0000,USD,Equities,$11.5200,10/24/2025 - 15:12
+SLMT,Brera Holdings PLC - Ordinary Shares - Class B,Market - Cover,US,20000,1.0000,USD,Equities,$11.5200,10/24/2025 - 15:12
+GNTA,GENTA INC,Short Proceeds,US,-50000,1.0000,USD,Equities,$6.0100,10/24/2025 - 15:09
+NEUP,Neuphoria Therapeutics Inc.,Short Proceeds,US,-40000,1.0000,USD,Equities,$6.1700,10/24/2025 - 15:09
+NUAI,New Era Energy & Digital Inc.,Short Proceeds,US,-40000,1.0000,USD,Equities,$5.8600,10/24/2025 - 15:08
+SLMT,Brera Holdings PLC - Ordinary Shares - Class B,Short Proceeds,US,-20000,1.0000,USD,Equities,$11.6500,10/23/2025 - 14:39
+ARMP,Armata Pharmaceuticals Inc,Short Proceeds,US,120229,1.0000,USD,Equities,$5.7000,10/23/2025 - 14:10
+ARMP,Armata Pharmaceuticals Inc,Market - Cover,US,120229,1.0000,USD,Equities,$5.7000,10/23/2025 - 14:10
+BNBX,Applied Dna Sciences Inc,Short Proceeds,US,80000,1.0000,USD,Equities,$3.9800,10/23/2025 - 13:56
+BNBX,Applied Dna Sciences Inc,Market - Cover,US,80000,1.0000,USD,Equities,$3.9800,10/23/2025 - 13:56
+BNBX,Applied Dna Sciences Inc,Short Proceeds,US,80000,1.0000,USD,Equities,$3.7500,10/23/2025 - 10:08
+ARMP,Armata Pharmaceuticals Inc,Short Proceeds,US,115000,1.0000,USD,Equities,$5.9000,10/23/2025 - 10:07
+ARMP,Armata Pharmaceuticals Inc,Short Proceeds,US,-80000,1.0000,USD,Equities,$6.4000,10/22/2025 - 15:50
+ARMP,Armata Pharmaceuticals Inc,Short Proceeds,US,-35229,1.0000,USD,Equities,$6.3800,10/22/2025 - 15:49
+BNBX,Applied Dna Sciences Inc,Short Proceeds,US,-140000,1.0000,USD,Equities,$5.0000,10/22/2025 - 15:48
+ARMP,Armata Pharmaceuticals Inc,Short Proceeds,US,-100000,1.0000,USD,Equities,$6.4900,10/22/2025 - 15:48
+ARMP,Armata Pharmaceuticals Inc,Short Proceeds,US,-20000,1.0000,USD,Equities,$8.0500,10/22/2025 - 15:10
+BNBX,Applied Dna Sciences Inc,Short Proceeds,US,-20000,1.0000,USD,Equities,$4.9200,10/22/2025 - 15:09
+RYOJ,rYojbaba Co. Ltd.,Short Proceeds,US,110000,1.0000,USD,Equities,$6.3800,10/22/2025 - 14:09
+RYOJ,rYojbaba Co. Ltd.,Market - Cover,US,110000,1.0000,USD,Equities,$6.3800,10/22/2025 - 14:09
+NERV,Minerva Neurosciences Inc,Short Proceeds,US,136448,1.0000,USD,Equities,$4.7400,10/22/2025 - 14:09
+NERV,Minerva Neurosciences Inc,Market - Cover,US,136448,1.0000,USD,Equities,$4.7400,10/22/2025 - 14:09
+RYOJ,rYojbaba Co. Ltd.,Short Proceeds,US,-50000,1.0000,USD,Equities,$6.5500,10/21/2025 - 14:59
+RYOJ,rYojbaba Co. Ltd.,Short Proceeds,US,-30000,1.0000,USD,Equities,$6.8100,10/21/2025 - 14:57
+RYOJ,rYojbaba Co. Ltd.,Short Proceeds,US,-30000,1.0000,USD,Equities,$7.2000,10/21/2025 - 14:52
+NERV,Minerva Neurosciences Inc,Short Proceeds,US,-36448,1.0000,USD,Equities,$7.0000,10/21/2025 - 14:46
+NERV,Minerva Neurosciences Inc,Short Proceeds,US,-60000,1.0000,USD,Equities,$7.6900,10/21/2025 - 14:41
+NERV,Minerva Neurosciences Inc,Short Proceeds,US,-20000,1.0000,USD,Equities,$7.8000,10/21/2025 - 14:40
+NERV,Minerva Neurosciences Inc,Short Proceeds,US,-20000,1.0000,USD,Equities,$8.9400,10/21/2025 - 13:15
+REPL,Replimune Group Inc,Short Proceeds,US,60000,1.0000,USD,Equities,$8.4500,10/21/2025 - 13:12
+REPL,Replimune Group Inc,Market - Cover,US,60000,1.0000,USD,Equities,$8.4500,10/21/2025 - 13:12
+NUAI,New Era Energy & Digital Inc.,Market - Sell,US,-40000,1.0000,USD,Equities,$4.7700,10/21/2025 - 10:18
+GSIT,GSI Technology Inc,Short Proceeds,US,40000,1.0000,USD,Equities,$13.1200,10/21/2025 - 10:05
+GSIT,GSI Technology Inc,Market - Cover,US,40000,1.0000,USD,Equities,$13.1200,10/21/2025 - 10:05
+NUAI,New Era Energy & Digital Inc.,Market - Buy,US,40000,1.0000,USD,Equities,$5.6400,10/20/2025 - 15:48
+REPL,Replimune Group Inc,Short Proceeds,US,-60000,1.0000,USD,Equities,$8.9100,10/20/2025 - 15:47
+GSIT,GSI Technology Inc,Short Proceeds,US,-40000,1.0000,USD,Equities,$12.8800,10/20/2025 - 15:47
+SPRB,Spruce Biosciences Inc,Short Proceeds,US,28000,1.0000,USD,Equities,$159.0000,10/09/2025 - 12:48
+SPRB,Spruce Biosciences Inc,Market - Cover,US,28000,1.0000,USD,Equities,$159.0000,10/09/2025 - 12:48
+,,Reward,,0,1.00,USD,,"$2,000,000.00",10/06/2025 - 16:11
+SPRB,Spruce Biosciences Inc,Short Proceeds,US,-28000,1.0000,USD,Equities,$39.2500,10/06/2025 - 12:48
+EPSM,Epsium Enterprise Ltd.,Short Proceeds,US,34000,1.0000,USD,Equities,$28.5900,10/06/2025 - 12:36
+EPSM,Epsium Enterprise Ltd.,Market - Cover,US,34000,1.0000,USD,Equities,$28.5900,10/06/2025 - 12:36
+ANRO,Alto Neuroscience Inc.,Short Proceeds,US,130000,1.0000,USD,Equities,$6.6400,10/06/2025 - 12:36
+ANRO,Alto Neuroscience Inc.,Market - Cover,US,130000,1.0000,USD,Equities,$6.6400,10/06/2025 - 12:36
+PLUG,Plug Power Inc,Short Proceeds,US,56000,1.0000,USD,Equities,$4.1600,10/06/2025 - 12:36
+PLUG,Plug Power Inc,Market - Cover,US,56000,1.0000,USD,Equities,$4.1600,10/06/2025 - 12:36
+PLUG,Plug Power Inc,Short Proceeds,US,-56000,1.0000,USD,Equities,$3.7200,10/03/2025 - 15:27
+EPSM,Epsium Enterprise Ltd.,Short Proceeds,US,-34000,1.0000,USD,Equities,$28.6300,10/03/2025 - 15:26
+ANRO,Alto Neuroscience Inc.,Short Proceeds,US,-130000,1.0000,USD,Equities,$7.6000,10/03/2025 - 15:25
+CIGL,Concorde International Group Ltd. - Ordinary Shares - Class A,Short Proceeds,US,286859,1.0000,USD,Equities,$3.8800,10/03/2025 - 15:23
+CIGL,Concorde International Group Ltd. - Ordinary Shares - Class A,Market - Cover,US,286859,1.0000,USD,Equities,$3.8800,10/03/2025 - 15:23
+TSHA,Taysha Gene Therapies Inc,Short Proceeds,US,143000,1.0000,USD,Equities,$4.6300,10/03/2025 - 13:59
+TSHA,Taysha Gene Therapies Inc,Market - Cover,US,143000,1.0000,USD,Equities,$4.6300,10/03/2025 - 13:59
+CIGL,Concorde International Group Ltd. - Ordinary Shares - Class A,Short Proceeds,US,-80000,1.0000,USD,Equities,$4.8100,10/02/2025 - 15:04
+CIGL,Concorde International Group Ltd. - Ordinary Shares - Class A,Short Proceeds,US,-46859,1.0000,USD,Equities,$4.8200,10/02/2025 - 14:52
+LRMR,Larimar Therapeutics Inc,Short Proceeds,US,60000,1.0000,USD,Equities,$4.2400,10/02/2025 - 14:51
+LRMR,Larimar Therapeutics Inc,Market - Cover,US,60000,1.0000,USD,Equities,$4.2400,10/02/2025 - 14:51
+SUGP,SU Group Holdings Ltd.,Short Proceeds,US,40000,1.0000,USD,Equities,$5.9800,10/02/2025 - 14:50
+SUGP,SU Group Holdings Ltd.,Market - Cover,US,40000,1.0000,USD,Equities,$5.9800,10/02/2025 - 14:50
+GLXG,Galaxy Payroll Group Ltd - Ordinary Shares - Class A,Short Proceeds,US,50000,1.0000,USD,Equities,$4.7500,10/02/2025 - 14:49
+GLXG,Galaxy Payroll Group Ltd - Ordinary Shares - Class A,Market - Cover,US,50000,1.0000,USD,Equities,$4.7500,10/02/2025 - 14:49
+TSHA,Taysha Gene Therapies Inc,Short Proceeds,US,-143000,1.0000,USD,Equities,$4.7900,10/02/2025 - 12:08
+CIGL,Concorde International Group Ltd. - Ordinary Shares - Class A,Short Proceeds,US,-160000,1.0000,USD,Equities,$4.1700,10/02/2025 - 12:04
+TORO,TORO VENTURES INC.,Short Proceeds,US,50000,1.0000,USD,Equities,$4.8000,10/02/2025 - 10:26
+TORO,TORO VENTURES INC.,Market - Cover,US,50000,1.0000,USD,Equities,$4.8000,10/02/2025 - 10:26
+LRMR,Larimar Therapeutics Inc,Short Proceeds,US,-60000,1.0000,USD,Equities,$4.2500,10/01/2025 - 14:16
+TORO,TORO VENTURES INC.,Short Proceeds,US,-50000,1.0000,USD,Equities,$4.0800,10/01/2025 - 14:15
+SUGP,SU Group Holdings Ltd.,Short Proceeds,US,-40000,1.0000,USD,Equities,$6.0500,10/01/2025 - 14:15
+GLXG,Galaxy Payroll Group Ltd - Ordinary Shares - Class A,Short Proceeds,US,-50000,1.0000,USD,Equities,$4.7500,10/01/2025 - 14:14
+IBG,Nature Group PLC,Short Proceeds,T,120000,0.7630,GBP,Equities,£3.5000,10/01/2025 - 14:13
+IBG,Nature Group PLC,Market - Cover,T,120000,0.7630,GBP,Equities,£3.5000,10/01/2025 - 14:13
+JFB,JFB Construction Holdings - Ordinary Shares - Class A,Short Proceeds,US,39000,1.0000,USD,Equities,$13.2000,10/01/2025 - 14:07
+JFB,JFB Construction Holdings - Ordinary Shares - Class A,Market - Cover,US,39000,1.0000,USD,Equities,$13.2000,10/01/2025 - 14:07
+ZURA,Zura Bio Ltd - Ordinary Shares - Class A,Short Proceeds,US,100000,1.0000,USD,Equities,$4.0200,10/01/2025 - 13:58
+ZURA,Zura Bio Ltd - Ordinary Shares - Class A,Market - Cover,US,100000,1.0000,USD,Equities,$4.0200,10/01/2025 - 13:58
+IBG,Nature Group PLC,Short Proceeds,T,-120000,0.7630,GBP,Equities,£4.5400,09/30/2025 - 15:36
+ENTA,Enanta Pharmaceuticals Inc,Short Proceeds,US,35000,1.0000,USD,Equities,$11.9500,09/30/2025 - 15:28
+ENTA,Enanta Pharmaceuticals Inc,Market - Cover,US,35000,1.0000,USD,Equities,$11.9500,09/30/2025 - 15:28
+BQ,Boqii Holding Limited - ADR,Short Proceeds,US,43000,1.0000,USD,Equities,$9.6400,09/30/2025 - 15:28
+BQ,Boqii Holding Limited - ADR,Market - Cover,US,43000,1.0000,USD,Equities,$9.6400,09/30/2025 - 15:28
+ZURA,Zura Bio Ltd - Ordinary Shares - Class A,Short Proceeds,US,-100000,1.0000,USD,Equities,$4.2800,09/30/2025 - 12:02
+JFB,JFB Construction Holdings - Ordinary Shares - Class A,Short Proceeds,US,-39000,1.0000,USD,Equities,$11.6500,09/29/2025 - 15:31
+BQ,Boqii Holding Limited - ADR,Short Proceeds,US,-43000,1.0000,USD,Equities,$11.7600,09/29/2025 - 15:30
+ENTA,Enanta Pharmaceuticals Inc,Short Proceeds,US,-35000,1.0000,USD,Equities,$14.0200,09/29/2025 - 15:29
+BIAF,BioAffinity Technologies Inc,Short Proceeds,US,115000,1.0000,USD,Equities,$4.2300,09/29/2025 - 15:26
+BIAF,BioAffinity Technologies Inc,Market - Cover,US,115000,1.0000,USD,Equities,$4.2300,09/29/2025 - 15:26
+PEPG,PepGen Inc,Short Proceeds,US,100000,1.0000,USD,Equities,$4.8600,09/29/2025 - 15:25
+PEPG,PepGen Inc,Market - Cover,US,100000,1.0000,USD,Equities,$4.8600,09/29/2025 - 15:25
+PEPG,PepGen Inc,Short Proceeds,US,-100000,1.0000,USD,Equities,$5.3100,09/26/2025 - 15:29
+BIAF,BioAffinity Technologies Inc,Short Proceeds,US,-115000,1.0000,USD,Equities,$5.6400,09/26/2025 - 15:27
+QURE,uniQure N.V.,Short Proceeds,US,14562,1.0000,USD,Equities,$52.2500,09/26/2025 - 11:17
+QURE,uniQure N.V.,Market - Cover,US,14562,1.0000,USD,Equities,$52.2500,09/26/2025 - 11:17
+PEPG,PepGen Inc,Short Proceeds,US,90000,1.0000,USD,Equities,$4.8600,09/26/2025 - 11:17
+PEPG,PepGen Inc,Market - Cover,US,90000,1.0000,USD,Equities,$4.8600,09/26/2025 - 11:17
+PEPG,PepGen Inc,Short Proceeds,US,-80000,1.0000,USD,Equities,$5.7300,09/25/2025 - 12:42
+QURE,uniQure N.V.,Short Proceeds,US,-2412,1.0000,USD,Equities,$51.3300,09/25/2025 - 12:39
+QURE,uniQure N.V.,Short Proceeds,US,-3000,1.0000,USD,Equities,$51.8600,09/25/2025 - 12:30
+LAC,Lithium Americas Corp (NewCo),Short Proceeds,US,13000,1.0000,USD,Equities,$7.0700,09/25/2025 - 12:27
+LAC,Lithium Americas Corp (NewCo),Market - Cover,US,13000,1.0000,USD,Equities,$7.0700,09/25/2025 - 12:27
+PEPG,PepGen Inc,Short Proceeds,US,-10000,1.0000,USD,Equities,$5.7500,09/25/2025 - 11:49
+QURE,uniQure N.V.,Short Proceeds,US,-4500,1.0000,USD,Equities,$48.7000,09/24/2025 - 12:16
+QURE,uniQure N.V.,Short Proceeds,US,-3000,1.0000,USD,Equities,$45.7800,09/24/2025 - 11:58
+LAC,Lithium Americas Corp (NewCo),Short Proceeds,US,-13000,1.0000,USD,Equities,$5.9200,09/24/2025 - 11:57
+QURE,uniQure N.V.,Short Proceeds,US,-1650,1.0000,USD,Equities,$43.0100,09/24/2025 - 11:44
+AAPL,Apple Inc,Market - Buy,US,100,1.0000,USD,Equities,$252.0000,09/24/2025 - 11:35
